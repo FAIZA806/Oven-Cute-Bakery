@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon"  href="images/carousel/header1.png">
+    <title>Oven Cute Bakery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+
+            <a href="index.html">
+                <div class="logo">
+                    <img src="images/carousel/Logo.jpg" alt="Oven Cute Bakery Logo">
+                    <!-- <h1> Oven Cute Bakery
+                        <span>S</span>
+                        hadrab Confectionaries Limited
+                    </h1> -->
+                </div>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#pastries">Pastries</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#order">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <!-- <div class="search-cart">
+                    <div class="search">
+                        <input type="text" placeholder="Search pastries...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                </div> -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <div class="cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel Background -->
+    <section id="home" class="hero-carousel">
+        <div class="carousel">
+
+            <div class="carousel-item active">
+                <img src="images/carousel/company.jpg" alt="Bakery Showcase 1">
+                <div class="hero-text-content" style="display: none;">
+                    <h1 class="class">Welcome to Oven Cute Bakery</h1>
+                    <p>Passion for quality</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="images/carousel/Row.jpg" alt="Bakery Showcase 2">
+                <div class="hero-text-content" style="display: none;">
+                    <h1>Nigerian Breads</h1>
+                    <p>Crafted with traditional methods</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="images/carousel/cup.jpg" alt="Bakery Showcase 2">
+                <div class="hero-text-content" style="display: none;">
+                    <h1>Nigerian Cup Cakes</h1>
+                    <p>Sweetness in every bite</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="images/carousel/cakke.jpg" alt="Bakery Showcase 2">
+                <div class="hero-text-content" style="display: none;">
+                    <h1>Cakes</h1>
+                    <p>Soft flavorful cakes baked to perfection</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="images/carousel/scott-eckersley-bXP4ijL9BrY-unsplash.jpg" alt="Bakery Showcase 3">
+                <div class="hero-text-content" style="display: none;">
+                    <h1>Sweet Treats</h1>
+                    <p>Every bite filled with warm, savory goodness</p>
+                </div>
+            </div>
+
+            
+            <div class="carousel-item">
+                <img src="images/carousel/Hot Dogs.jpg" alt="Bakery Showcase 3">
+                <div class="hero-text-content" style="display: none;">
+                    <h1>Delicious</h1>
+                    <p>Indulge in our desserts</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <h1>Welcome to Oven Cute Bakery</h1>
+            <p>Delicious pastries made with love and the finest ingredients</p>
+            <a href="#order" class="btn-primary">Order Now</a>
+        </div>
+        
+        <button class="carousel-control prev" aria-label="Previous slide">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <button class="carousel-control next" aria-label="Next slide">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <div class="carousel-indicators">
+            <button class="indicator active" aria-label="Go to slide 1"></button>
+            <button class="indicator" aria-label="Go to slide 2"></button>
+            <button class="indicator" aria-label="Go to slide 3"></button>
+        </div>
+    </section>
+
+    <!-- Pastries Showcase Section -->
+    <section id="pastries" class="pastries">
+        <div class="container">
+            <h2 class="section-title">Our Delicious Pastries</h2>
+            <div class="pastry-grid">
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/Special Bread.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Special Breads</h3>
+                        <div class="pastry-description">Your everyday bread, made extra special.</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/Wheat Bread.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Wheat Bread</h3>
+                        <div class="pastry-description">Wholesome wheat goodness in every slice.</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/Special Fancy Bread.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Special Fancy Bread</h3>
+                        <div class="pastry-description">Bread made fancy flavour made unforgettable.</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/Coconut Bread.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Coconut Bread</h3>
+                        <div class="pastry-description">Coconut whispers in every warm slice.</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/Fruit bread.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Fruit bread</h3> 
+                        <div class="pastry-description">Bread that taste like a sweet fruit festival.</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/Jam Donut.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Jam Donut</h3>
+                        <div class="pastry-description">Jam-filled joy in every bite.</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/Donuts.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Plan Donuts</h3>
+                        <div class="pastry-description">Simple, soft, and impossible to resist.</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/cupcakes.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Cupcakes</h3>
+                        <div class="pastry-description">Sweetness that sticks with you.</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/puff puff.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Puff Puff</h3>
+                        <div class="pastry-description">Golden Bites of Happiness.</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/Vanilla Cake.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Vanilla Cake</h3>
+                        <div class="pastry-description">Vanilla dreams you can bite into.</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/IMG-20251102-WA0047.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Kids Birthday cakes</h3>
+                        <div class="pastry-description">Customisable Kids Birthday Cakes .</div>
+                    </div>
+                </div>
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/Fish Pie.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Fish Pie</h3>
+                        <div class="pastry-description">A pie that taste like home.</div>
+                    </div>
+                </div>
+
+
+                
+
+
+                <div class="pastry-card">
+                    <div class="pastry-image">
+                        <img src="images/carousel/scott-eckersley-bXP4ijL9BrY-unsplash.jpg" alt="Chocolate Croissant">
+                    </div>
+                    <div class="pastry-info">
+                        <h3>Meat Pie</h3> 
+                        <div class="pastry-description">Your taste bud's new obsession.</div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- Order Section -->
+    <section id="order" class="order">
+        <div class="container">
+            <h2 class="section-title">Place Your Order</h2>
+            <div class="order-content">
+                <div class="order-form">
+                    <h3>Delivery Information</h3>
+                    <form id="orderForm" action="process_order.php" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Delivery Address</label>
+                            <textarea id="address" name="address" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="delivery-date">Delivery Date</label>
+                            <input type="date" id="delivery-date" name="delivery_date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="delivery-time">Delivery Time</label>
+                            <select id="delivery-time" name="delivery_time" required>
+                                <option value="">Select a time</option>
+                                <option value="morning">Morning (9am - 12pm)</option>
+                                <option value="afternoon">Afternoon (12pm - 5pm)</option>
+                                <option value="evening">Evening (5pm - 8pm)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="notes">Special Instructions</label>
+                            <textarea id="notes" name="notes"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Place Order</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Our Location</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Visit Us</h3>
+                            <p>72 Gado Nasko Road, Kubwa, Abuja, Nigeria </p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>+2348033466304</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email Us</h3>
+                            <p>info@ovencutebakery.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Opening Hours</h3>
+                            <p>Monday - Friday: 7am - 7pm</p>
+                            <p>Saturday - Sunday: 8am - 5pm</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215573814498!2d-73.98784492422904!3d40.75798657138946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1629321915684!5m2!1sen!2sus" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="social-media">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/carousel/Logo.jpg" style="height: 200px; border-radius: 30px;" alt="Oven Cute Bakery Logo">
+                    <!-- <h2>Oven Cute Bakery</h2> -->
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="#order">Order</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Oven Cute Bakery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    Cart Modal
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Your Cart</h2>
+            <div class="cart-modal-items">
+                Cart items will be loaded dynamically with JavaScript
+            </div>
+            <div class="cart-modal-total">
+                <p>Total: <span id="modal-total-amount">₦0.00</span></p>
+            </div>
+            <div class="cart-modal-buttons">
+                <button class="btn-secondary" id="clearCart">Clear Cart</button>
+                <a href="#order" class="btn-primary" id="checkoutBtn">Checkout</a>
+            </div>
+        </div>
+    </div> 
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
+<!-- make what our customer have to say in about us a carousel -->
